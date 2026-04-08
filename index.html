@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vikas | Portfolio</title>
+  <meta
+    name="description"
+    content="Interactive portfolio website for Vikas featuring projects, skills, services, and a functional contact section."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Manrope:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="cursor cursor-dot" aria-hidden="true"></div>
+  <div class="cursor cursor-ring" aria-hidden="true"></div>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="#hero">Vikas</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Open menu">
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav" id="site-nav">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="hero">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Creative Developer Portfolio</p>
+          <h1>Building sleek digital experiences that people remember.</h1>
+          <p class="hero-text">
+            I design and develop responsive websites, engaging interfaces, and polished product experiences
+            that turn ideas into interactive reality.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore Work</a>
+            <a class="button button-secondary" href="#contact">Contact Me</a>
+          </div>
+          <div class="hero-stats">
+            <article>
+              <strong>15+</strong>
+              <span>Projects delivered</span>
+            </article>
+            <article>
+              <strong>4</strong>
+              <span>Core specialties</span>
+            </article>
+            <article>
+              <strong>100%</strong>
+              <span>Responsive builds</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="hero-card reveal">
+          <div class="profile-panel">
+            <div class="profile-badge">Available for freelance</div>
+            <h2>Frontend Developer</h2>
+            <p>
+              Focused on modern UI, performance, smooth micro-interactions, and user-first design systems.
+            </p>
+            <ul class="profile-list">
+              <li>Responsive websites</li>
+              <li>Interactive components</li>
+              <li>Portfolio & landing pages</li>
+              <li>Brand-forward design execution</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section" id="about">
+        <div class="section-heading reveal">
+          <p class="eyebrow">About Me</p>
+          <h2>Design-minded code with a product mindset.</h2>
+        </div>
+        <div class="about-grid">
+          <article class="about-card reveal">
+            <h3>Who I Am</h3>
+            <p>
+              I create portfolio websites, business pages, and modern web experiences that balance visual impact
+              with clean usability.
+            </p>
+          </article>
+          <article class="about-card reveal">
+            <h3>How I Work</h3>
+            <p>
+              I combine structure, animation, and thoughtful content flow so every section feels alive and easy to use.
+            </p>
+          </article>
+          <article class="about-card reveal">
+            <h3>What I Value</h3>
+            <p>
+              Clear communication, fast loading experiences, mobile-first layouts, and interfaces that feel premium.
+            </p>
+          </article>
+        </div>
+
+        <div class="skills reveal">
+          <div class="skill-chip">HTML5</div>
+          <div class="skill-chip">CSS3</div>
+          <div class="skill-chip">JavaScript</div>
+          <div class="skill-chip">Responsive Design</div>
+          <div class="skill-chip">UI Animation</div>
+          <div class="skill-chip">Landing Pages</div>
+          <div class="skill-chip">Portfolio Sites</div>
+          <div class="skill-chip">Brand Styling</div>
+        </div>
+      </section>
+
+      <section class="projects section" id="projects">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Featured Projects</p>
+          <h2>Selected work designed to stand out.</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card reveal tilt-card">
+            <div class="project-top">
+              <span class="project-tag">UI / UX</span>
+              <h3>Creative Agency Landing Page</h3>
+            </div>
+            <p>
+              A conversion-focused landing page with immersive sections, strong typography, and animated storytelling.
+            </p>
+            <button class="project-toggle" type="button">View Details</button>
+            <div class="project-details">
+              <p>Built for fast browsing, bold brand presentation, and strong lead-generation flow.</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal tilt-card">
+            <div class="project-top">
+              <span class="project-tag">Development</span>
+              <h3>Business Portfolio Website</h3>
+            </div>
+            <p>
+              A fully responsive company profile site with service highlights, testimonials, and direct inquiry actions.
+            </p>
+            <button class="project-toggle" type="button">View Details</button>
+            <div class="project-details">
+              <p>Focused on credibility, clarity, and clean content structure across mobile and desktop.</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal tilt-card">
+            <div class="project-top">
+              <span class="project-tag">Interactive</span>
+              <h3>Personal Brand Experience</h3>
+            </div>
+            <p>
+              A portfolio experience with animated reveal effects, project storytelling, and strong visual hierarchy.
+            </p>
+            <button class="project-toggle" type="button">View Details</button>
+            <div class="project-details">
+              <p>Designed to feel premium while keeping navigation effortless and content easy to scan.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="services section" id="services">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Services</p>
+          <h2>What I can help you build.</h2>
+        </div>
+        <div class="service-grid">
+          <article class="service-card reveal">
+            <h3>Portfolio Websites</h3>
+            <p>Showcase your work with a sharp personal brand and smooth navigation.</p>
+          </article>
+          <article class="service-card reveal">
+            <h3>Business Landing Pages</h3>
+            <p>Promote products or services with high-impact, conversion-friendly sections.</p>
+          </article>
+          <article class="service-card reveal">
+            <h3>Responsive Redesigns</h3>
+            <p>Refresh outdated websites with better layout, modern visuals, and mobile support.</p>
+          </article>
+          <article class="service-card reveal">
+            <h3>Interactive Frontend</h3>
+            <p>Add motion, engagement, and polished details that improve user experience.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact section" id="contact">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Contact</p>
+          <h2>Let’s build something strong together.</h2>
+        </div>
+
+        <div class="contact-layout">
+          <article class="contact-panel reveal">
+            <h3>Get in touch</h3>
+            <p>
+              Send a message using the form and your email app will open with everything pre-filled. You can also
+              reach out directly below.
+            </p>
+            <div class="contact-links">
+              <a href="mailto:vikas@example.com">vikas@example.com</a>
+              <a href="tel:+910000000000">+91 00000 00000</a>
+            </div>
+          </article>
+
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <label>
+              Name
+              <input type="text" id="name" name="name" placeholder="Your name" required>
+            </label>
+            <label>
+              Email
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            </label>
+            <label>
+              Subject
+              <input type="text" id="subject" name="subject" placeholder="Project inquiry" required>
+            </label>
+            <label>
+              Message
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project" required></textarea>
+            </label>
+            <button class="button button-primary" type="submit">Send Message</button>
+            <p class="form-status" id="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
