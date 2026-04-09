@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import HeroScene from "@/components/hero-scene";
+import { getCloudinaryImageUrl, getCloudinaryVideoUrl } from "@/lib/cloudinary";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -59,19 +60,58 @@ const projects = [
     category: "Design System",
     summary: "Poster design, key visuals, social creatives, thumbnails, packaging presentations, and identity-led compositions.",
     gallery: [
-      { src: "/graphics/001.png", alt: "Premium box packaging graphic presentation" },
-      { src: "/graphics/1402.png", alt: "Decorative gift hamper packaging design" },
-      { src: "/graphics/Card.png", alt: "Samurai themed business card front design" },
-      { src: "/graphics/CardBack.png", alt: "Samurai themed business card back design" },
-      { src: "/graphics/Dress Design.jpg", alt: "Dress pattern design concept artwork" },
-      { src: "/graphics/Grid_06.png", alt: "Blossom Royale box campaign design" },
-      { src: "/graphics/Grid_14.png", alt: "Elegant gift set campaign design" },
-      { src: "/graphics/Grid10.png", alt: "Premium gifting box showcase design" },
-      { src: "/graphics/Hellas_Poster.png", alt: "Hellas grand opening restaurant poster" },
-      { src: "/graphics/Magazine.png", alt: "Vanity Fair style editorial cover design" },
-      { src: "/graphics/Manipulation01.jpg", alt: "Window to space photo manipulation artwork" },
-      { src: "/graphics/Photo_Manipulation.png", alt: "Surreal environment photo manipulation artwork" },
-      { src: "/graphics/Standee09.png", alt: "Sports event standee and save the date design" }
+      {
+        src: getCloudinaryImageUrl("graphics/001.png") || "/graphics/001.png",
+        alt: "Premium box packaging graphic presentation"
+      },
+      {
+        src: getCloudinaryImageUrl("graphics/1402.png") || "/graphics/1402.png",
+        alt: "Decorative gift hamper packaging design"
+      },
+      {
+        src: getCloudinaryImageUrl("graphics/Card.png") || "/graphics/Card.png",
+        alt: "Samurai themed business card front design"
+      },
+      {
+        src: getCloudinaryImageUrl("graphics/CardBack.png") || "/graphics/CardBack.png",
+        alt: "Samurai themed business card back design"
+      },
+      {
+        src: getCloudinaryImageUrl("graphics/Dress Design.jpg") || "/graphics/Dress Design.jpg",
+        alt: "Dress pattern design concept artwork"
+      },
+      {
+        src: getCloudinaryImageUrl("graphics/Grid_06.png") || "/graphics/Grid_06.png",
+        alt: "Blossom Royale box campaign design"
+      },
+      {
+        src: getCloudinaryImageUrl("graphics/Grid_14.png") || "/graphics/Grid_14.png",
+        alt: "Elegant gift set campaign design"
+      },
+      {
+        src: getCloudinaryImageUrl("graphics/Grid10.png") || "/graphics/Grid10.png",
+        alt: "Premium gifting box showcase design"
+      },
+      {
+        src: getCloudinaryImageUrl("graphics/Hellas_Poster.png") || "/graphics/Hellas_Poster.png",
+        alt: "Hellas grand opening restaurant poster"
+      },
+      {
+        src: getCloudinaryImageUrl("graphics/Magazine.png") || "/graphics/Magazine.png",
+        alt: "Vanity Fair style editorial cover design"
+      },
+      {
+        src: getCloudinaryImageUrl("graphics/Manipulation01.jpg") || "/graphics/Manipulation01.jpg",
+        alt: "Window to space photo manipulation artwork"
+      },
+      {
+        src: getCloudinaryImageUrl("graphics/Photo_Manipulation.png") || "/graphics/Photo_Manipulation.png",
+        alt: "Surreal environment photo manipulation artwork"
+      },
+      {
+        src: getCloudinaryImageUrl("graphics/Standee09.png") || "/graphics/Standee09.png",
+        alt: "Sports event standee and save the date design"
+      }
     ]
   },
   {
@@ -79,14 +119,38 @@ const projects = [
     category: "Post Production",
     summary: "Fast-paced edits, cinematic pacing, transitions, music sync, and polished delivery for digital platforms.",
     videos: [
-      { src: "/video%20editing/01.mp4", label: "Edit 01" },
-      { src: "/video%20editing/24_2.mp4", label: "Edit 24_2" },
-      { src: "/video%20editing/Interview1_v03.mp4", label: "Interview Cut" },
-      { src: "/video%20editing/Kinetic%20Typography.mp4", label: "Kinetic Typography" },
-      { src: "/video%20editing/Motion%20Graphic.mp4", label: "Motion Graphic" },
-      { src: "/video%20editing/Running_4.mp4", label: "Running Sequence" },
-      { src: "/video%20editing/script03_v03.mp4", label: "Script 03" },
-      { src: "/video%20editing/Script06_v04.mp4", label: "Script 06" }
+      {
+        src: getCloudinaryVideoUrl("video editing/01.mp4") || "/video%20editing/01.mp4",
+        label: "Edit 01"
+      },
+      {
+        src: getCloudinaryVideoUrl("video editing/24_2.mp4") || "/video%20editing/24_2.mp4",
+        label: "Edit 24_2"
+      },
+      {
+        src: getCloudinaryVideoUrl("video editing/Interview1_v03.mp4") || "/video%20editing/Interview1_v03.mp4",
+        label: "Interview Cut"
+      },
+      {
+        src: getCloudinaryVideoUrl("video editing/Kinetic Typography.mp4") || "/video%20editing/Kinetic%20Typography.mp4",
+        label: "Kinetic Typography"
+      },
+      {
+        src: getCloudinaryVideoUrl("video editing/Motion Graphic.mp4") || "/video%20editing/Motion%20Graphic.mp4",
+        label: "Motion Graphic"
+      },
+      {
+        src: getCloudinaryVideoUrl("video editing/Running_4.mp4") || "/video%20editing/Running_4.mp4",
+        label: "Running Sequence"
+      },
+      {
+        src: getCloudinaryVideoUrl("video editing/script03_v03.mp4") || "/video%20editing/script03_v03.mp4",
+        label: "Script 03"
+      },
+      {
+        src: getCloudinaryVideoUrl("video editing/Script06_v04.mp4") || "/video%20editing/Script06_v04.mp4",
+        label: "Script 06"
+      }
     ]
   },
   {
